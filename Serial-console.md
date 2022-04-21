@@ -6,7 +6,7 @@ sudo GenBerry --enable-serial
 ```
 To connect your Pi to the computer using the serial console, you have to use a USB-Serial converter like this one:
 
-![picture of the converter](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/USB-Serial.webp)
+![picture of the converter](https://raw.githubusercontent.com/ConnerWill/GenBerry/develop/Medias/USB-Serial.webp)
 
 You only meed 3 connectors (Don't connect the +3.3V and/or +5V):
 * GND
@@ -21,4 +21,4 @@ minicom -D /dev/ttyUSB0 -o -b 115200
 ```
 With `CTRL+a+o` access to the `Serial port configuration` and make sure you have the same value (except for the name of the device of course) as the picture below:
 
-![picture of the minicom screen](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/minicom_config.webp)
+![picture of the minicom screen](https://raw.githubusercontent.com/connerwill/GenBerry/develop/Medias/minicom_config.webp)
