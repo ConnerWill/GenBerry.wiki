@@ -1,5 +1,6 @@
 # Welcome to the GenBerry wiki
-![logo GenBerry: a gentoo logo with raspberry texture](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GenBerry.webp)
+![logo GenBerry: a gentoo logo with raspberry texture](https://raw.githubusercontent.com/
+ConnerWill/GenBerry/develop/Medias/GenBerry.webp)
 
 Here you can find several information about GenBErry
 
@@ -57,7 +58,9 @@ As an example i wrote a [pidp11 template](../blob/develop/Templates/pidp11) whic
 |Need ssh| X | X | X | |
 |Internet access| X | X | X | |
 |Watch live boot messages| | | | X |
-|Connection| |![Ethernet connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_ethernet.webp)|![USB connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_usb.webp)|![Serial connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_serial.webp)|
+|Connection| |![Ethernet connection](https://raw.githubusercontent.com/
+ConnerWill/GenBerry/develop/Medias/GB_ethernet.webp)|![USB connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_usb.webp)|![Serial connection](https://raw.githubusercontent.com/
+ConnerWill/GenBerry/develop/Medias/GB_serial.webp)|
 
 ## [Localize your Pi](Localization) ##
 
