@@ -14,15 +14,6 @@ LOCALES=("en_US.UTF-8 UTF-8")
 
 ```
 
-
-<sub>
-SUB
-</sub>
-<sup>
-SUP
-</sup>
-
-
 ## Fix your timezone
 
 Here again two possibilities:
