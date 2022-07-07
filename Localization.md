@@ -54,8 +54,8 @@ KEYMAPS="us"
 ```
 
 
-
-
+	<sub>SUB</sub>
+	<sup>SUP</sup>
 
 
 
