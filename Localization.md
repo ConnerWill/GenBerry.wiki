@@ -22,8 +22,7 @@ Here again two possibilities:
 
 *Here are some other options you will want to change:*
 
-```shell
-
+```Make
 # Path to sdcard/usb to install the image on (CONTENTS WILL BE ERASED!!)
 CARD="/dev/sdb"
 
@@ -51,6 +50,7 @@ LOCALES=("en_US.UTF-8 UTF-8")
 
 # Default keymap
 KEYMAPS="us"
+
 ```
 
 
