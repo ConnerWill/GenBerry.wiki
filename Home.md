@@ -27,7 +27,7 @@ You can customize the final image using the CLI options, the configuration files
 
 In this [page](Options) you will find the complete description of the several options. You have the short options which require an argument and the long options which doesn't. As you will notice, the command line you will have to use to generate a specific system could be very long. To shorten it, you could use the configuration files.
 
-You can use the charts on [this page](Which-options-to-use-%3F)
+You can use the charts on [this page](https://github.com/dervishe-/GenBerry/wiki/Which-options-to-use-%3F)
 
 ### Configuration files
 
