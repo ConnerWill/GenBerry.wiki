@@ -9,7 +9,7 @@ To fix the keyboard layout on the built system, you have two possibilities:
 The several values for the locale can be specified in the same [config file](../blob/develop/Configs/GenBerry.cfg) with the `LOCALES` variable.
 Actually, the default value is:
 
-```shell
+```MakeFile
 LOCALES=("en_US.UTF-8 UTF-8")
 
 ```
