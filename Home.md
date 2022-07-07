@@ -1,6 +1,5 @@
 # Welcome to the GenBerry wiki
-![logo GenBerry: a gentoo logo with raspberry texture](https://raw.githubusercontent.com/
-ConnerWill/GenBerry/develop/Medias/GenBerry.webp)
+[![logo GenBerry: a gentoo logo with raspberry texture](https://raw.githubusercontent.com/)](ConnerWill/GenBerry/develop/Medias/GenBerry.webp)
 
 Here you can find several information about GenBErry
 
